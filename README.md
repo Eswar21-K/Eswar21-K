@@ -8,17 +8,9 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eswarvendan0306@gmail.com)
 
 ## About Me
-Developer with strong knowledge of **Java, Python and PHP**, and hands-on
-experience building web applications and backend systems using **Spring,
-Spring Boot, Django and Flask**. Skilled in developing **REST APIs**,
-implementing server-side logic and working with relational databases such as
-**MySQL and SQLite**. Experienced in frontend development using **HTML, CSS and
-JavaScript**, with a solid understanding of **SDLC, OOP principles and MVC
-architecture**.
+M.Sc. Information Technology student and developer with strong knowledge of **Java, Python and PHP**, and hands-on experience building web applications and backend systems using **Spring, Spring Boot, Django and Flask**. Skilled in developing **REST APIs**, implementing server-side logic and working with relational databases such as **MySQL and SQLite**. Experienced in frontend development using **HTML, CSS and JavaScript**, with a solid understanding of **SDLC, OOP principles and MVC architecture**.
 
-Completed **five internships** in Java, Python, full stack and web
-development. Currently pursuing **M.Sc. Information Technology** at
-Bishop Heber College, Trichy.
+Completed **five internships** in Java, Python, full stack and web development. Currently pursuing **M.Sc. Information Technology** at Bishop Heber College, Trichy.
 
 **Open to:** Java Developer · Python Developer · Backend Developer · Full Stack Developer
 
