@@ -1,5 +1,5 @@
 # Eswar K
-### Full Stack Developer | Java · Spring Boot · Python · Django
+### Java & Python Developer | Spring Boot · Django · Flask · REST APIs · MySQL
 
 📍 Trichy, Tamil Nadu
 
@@ -8,40 +8,58 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eswarvendan0306@gmail.com)
 
 ## About Me
-I am pursuing an M.Sc. in Information Technology at Bishop Heber College.
-I build web applications and REST APIs using Java (Spring Boot) and
-Python (Django), and have completed five internships.
+Developer with strong knowledge of **Java, Python and PHP**, and hands-on
+experience building web applications and backend systems using **Spring,
+Spring Boot, Django and Flask**. Skilled in developing **REST APIs**,
+implementing server-side logic and working with relational databases such as
+**MySQL and SQLite**. Experienced in frontend development using **HTML, CSS and
+JavaScript**, with a solid understanding of **SDLC, OOP principles and MVC
+architecture**.
+
+Completed **five internships** in Java, Python, full stack and web
+development. Currently pursuing **M.Sc. Information Technology** at
+Bishop Heber College, Trichy.
+
+**Open to:** Java Developer · Python Developer · Backend Developer · Full Stack Developer
 
 ## Technical Skills
-**Languages:** ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
+**Languages:** Java, Python, PHP, C, C++
 **Frontend:** HTML5, CSS3, JavaScript
-**Backend:** Spring, Spring Boot, Django, PHP, .NET Framework
-**Database:** MySQL, SQLite
+**Backend:** Spring, Spring Boot, Django, Flask, PHP, .NET Framework
+**Database:** MySQL, SQLite, SQL Queries, Database Design
 **Tools:** Git, GitHub, Eclipse, VS Code
 
 ## Featured Projects
 | Project | Description | Tech |
 |---|---|---|
-| [AgriHire](https://github.com/Eswar21-K/Agrihire) | Agricultural workforce management | Django, SQLite, JavaScript |
-| FinTech Fraud Detection | Transaction monitoring and risk scoring | Java, Spring Boot, MySQL |
-| Research Collaboration Analyzer | Publications and co-author networks | Django, SQLite, JavaScript |
-| Air Pollution Monitor | Real-time gas monitoring | ESP8266, MQ135, Embedded C |
+| [AgriHire](https://github.com/Eswar21-K/Agrihire) | Agricultural workforce management platform | Python, Django, SQLite, JavaScript |
+| FinTech Risk & Fraud Detection | Transaction monitoring and risk scoring | Java, Spring Boot, MySQL |
+| Scientific Collaboration Network Analyzer | Research publications, co-authorship networks and institutional collaborations | Python, Django, SQLite, JavaScript |
+| Air Pollution Monitoring System | Real-time gas monitoring | ESP8266, MQ135, Embedded C |
 
 ## Internships
-- **Python Intern**, Infosys Springboard (Jun – Aug 2026)
+- **Python Intern**, Infosys Springboard 7.0 (Jun – Aug 2026)
 - **Java Development Intern**, Zaalima (Dec 2025 – Feb 2026)
 - **Java Development Intern**, Dovoo Technologies (Oct – Dec 2025)
 - **Web Development Intern**, Elevate Labs (May – Jun 2025)
 - **Full Stack Development Intern**, Systech Solutions (Apr – May 2025)
 
+## Education
+- **M.Sc. Information Technology**, Bishop Heber College, Trichy (2026 – 2028)
+- **B.Voc. Information Technology**, Bishop Heber College, Trichy (2023 – 2026), CGPA 8.74 / 10
+
 ## Achievements
-- 🥈 2nd Prize, Ideathon at Holy Cross College (2026)
-- 🎓 1st Rank in Semesters 5 and 6, B.Voc IT (CGPA 8.74)
-- 🚀 Hackathon Finalist
+- 🥈 **Ideathon Winner (2nd Prize)**, Holy Cross College, Trichy (2026)
+- 🚀 **Hackathon Finalist**, selected for the final rounds on project innovation
+- 🎓 **1st Rank** in Semesters 5 and 6, and **2nd Rank** in Semesters 3 and 4, Department of IT
+- 🤝 **Department Secretary** and **Campus Ambassador**, Bishop Heber College
 
 ## Certifications
-Full Stack Development (Meta) · Full Stack Software Development Assessment (IBM)
+- Full Stack Development, Meta (Coursera)
+- Full Stack Software Development Assessment, IBM (Coursera)
+- Full Stack Java Developer, Systech Solutions
+- Java Programming and Python Programming, TechGyan
+- AI for Beginners, HP LIFE
 
 ## Languages Known
 English, Tamil
