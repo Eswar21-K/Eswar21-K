@@ -20,12 +20,40 @@ Completed **five internships** in Java, Python, full stack and web development.
   <img src="skills-logos-2rows.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, MySQL, SQLite" width="800">
 </p>
 ## Featured Projects
-| Project | Description | Tech |
-|---|---|---|
-| [AgriHire](https://github.com/Eswar21-K/Agrihire) | Agricultural workforce management platform | Python, Django, SQLite, JavaScript |
-| FinTech Risk & Fraud Detection | Transaction monitoring and risk scoring | Java, Spring Boot, MySQL |
-| Scientific Collaboration Network Analyzer | Research publications, co-authorship networks and institutional collaborations | Python, Django, SQLite, JavaScript |
-| Air Pollution Monitoring System | Real-time gas monitoring | ESP8266, MQ135, Embedded C |
+
+### 🌾 [AgriHire](https://github.com/Eswar21-K/Agrihire)
+**Agricultural workforce management platform**
+EDIT: one line on what problem it solves, for example "Connects farmers with workers and manages bookings."
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[Code](https://github.com/Eswar21-K/Agrihire) · [Live Demo](EDIT-LINK-OR-DELETE)
+
+---
+
+### 🛡️ FinTech Risk & Fraud Detection System
+**Transaction monitoring and risk scoring**
+EDIT: one line, for example "Flags suspicious transactions using rule-based risk scores."
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[Code](EDIT-REPO-LINK)
+
+---
+
+### 🔬 Scientific Collaboration Network Analyzer
+**Research publications, co-authorship networks and institutional collaborations**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+[Code](EDIT-REPO-LINK)
 
 ## Internships
 - **Python Intern**, Infosys Springboard 7.0 (Jun – Aug 2026)
