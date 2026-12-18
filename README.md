@@ -1,5 +1,5 @@
 # Eswar K
-### Java & Python Developer | Spring Boot · Django · Flask · REST APIs · MySQL
+### Java & Python Developer | Fresher | Spring Boot · Django · Flask · REST APIs · MySQL
 
 📍 Trichy, Tamil Nadu
 
@@ -12,48 +12,21 @@ M.Sc. Information Technology student and developer with strong knowledge of **Ja
 
 Completed **five internships** in Java, Python, full stack and web development.
 
-**Open to:** Java Developer · Python Developer · Backend Developer · Full Stack Developer
+**Seeking:** Entry-level Java Developer · Python Developer · Backend Developer · Full Stack Developer roles
 
 ## Technical Skills
 
 <p align="center">
   <img src="skills-logos-2rows.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, MySQL, SQLite" width="800">
 </p>
+
 ## Featured Projects
 
-### 🌾 [AgriHire](https://github.com/Eswar21-K/Agrihire)
-**Agricultural workforce management platform**
-EDIT: one line on what problem it solves, for example "Connects farmers with workers and manages bookings."
+<p align="center">
+  <a href="https://github.com/Eswar21-K?tab=repositories"><img src="projects-all.svg" alt="Featured projects: AgriHire (Python, Django, SQLite, JavaScript); FinTech Fraud Detection (Java, Spring Boot, MySQL); Collaboration Analyzer (Python, Django, SQLite); Air Pollution Monitor (ESP8266, MQ135, Embedded C); Fertilizer Shop System (Java, MySQL); Book Shop Mobile App (Java, XML)" width="700"></a>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[Code](https://github.com/Eswar21-K/Agrihire) · [Live Demo](EDIT-LINK-OR-DELETE)
-
----
-
-### 🛡️ FinTech Risk & Fraud Detection System
-**Transaction monitoring and risk scoring**
-EDIT: one line, for example "Flags suspicious transactions using rule-based risk scores."
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-[Code](EDIT-REPO-LINK)
-
----
-
-### 🔬 Scientific Collaboration Network Analyzer
-**Research publications, co-authorship networks and institutional collaborations**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-[Code](EDIT-REPO-LINK)
+**Project links:** [AgriHire](https://github.com/Eswar21-K/Agrihire) · [FinTech Fraud Detection](EDIT-REPO-LINK) · [Collaboration Analyzer](EDIT-REPO-LINK) · [Air Pollution Monitor](EDIT-REPO-LINK) · [Fertilizer Shop System](EDIT-REPO-LINK) · [Book Shop Mobile App](EDIT-REPO-LINK)
 
 ## Internships
 - **Python Intern**, Infosys Springboard 7.0 (Jun – Aug 2026)
