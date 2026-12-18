@@ -1,5 +1,5 @@
-# Hi, I'm Eswar K 👋
-### Full Stack Developer | Java · Python · Spring Boot · Django
+# Eswar K
+### Full Stack Developer | Java · Spring Boot · Python · Django
 
 📍 Trichy, Tamil Nadu
 
