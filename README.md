@@ -17,7 +17,7 @@ Completed **five internships** in Java, Python, full stack and web development.
 ## Technical Skills
 
 <p align="center">
-  <img src="skills.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, .NET, MySQL, SQLite, Git, GitHub, Eclipse, VS Code" width="100%">
+  <img src="skills-shake.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, .NET, MySQL, SQLite, Git, GitHub, Eclipse, VS Code" width="100%">
 </p>
 ## Featured Projects
 | Project | Description | Tech |
