@@ -58,5 +58,3 @@ Completed **five internships** in Java, Python, full stack and web development.
 - Java Programming and Python Programming, TechGyan
 - AI for Beginners, HP LIFE
 
-## Languages Known
-English, Tamil
