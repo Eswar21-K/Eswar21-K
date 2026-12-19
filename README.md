@@ -53,9 +53,8 @@ Completed **five internships** in Java, Python, full stack and web development.
 ## Internships
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eswar-k-5072b2301"><img src="internships.svg" alt="Internships: Python Intern at Infosys Springboard 7.0 (Jun 2026 – Aug 2026); Java Development Intern at Zaalima (Dec 2025 – Feb 2026); Java Development Intern at Dovoo Technologies (Oct 2025 – Dec 2025); Web Development Intern at Elevate Labs (May 2025 – Jun 2025); Full Stack Development Intern at Systech Solutions (Apr 2025 – May 2025)" width="750"></a>
+  <img src="internships.svg" alt="Internships: Python Intern at Infosys Springboard 7.0 (Jun 2026 – Aug 2026); Java Development Intern at Zaalima (Dec 2025 – Feb 2026); Java Development Intern at Dovoo Technologies (Oct 2025 – Dec 2025); Web Development Intern at Elevate Labs (May 2025 – Jun 2025); Full Stack Development Intern at Systech Solutions (Apr 2025 – May 2025)" width="750">
 </p>
-
 
 
 ## Education
