@@ -23,11 +23,15 @@ Completed **five internships** in Java, Python, full stack and web development.
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Eswar21-K?tab=repositories"><img src="projects-all.svg" alt="Featured projects: AgriHire (Python, Django, SQLite, JavaScript); FinTech Fraud Detection (Java, Spring Boot, MySQL); Collaboration Analyzer (Python, Django, SQLite); Air Pollution Monitor (ESP8266, MQ135, Embedded C); Fertilizer Shop System (Java, MySQL); Book Shop Mobile App (Java, XML)" width="700"></a>
+  <a href="https://github.com/Eswar21-K/Agrihire"><img src="box-agrihire.svg" alt="AgriHire - Python, Django, SQLite, JavaScript" width="32%"></a>
+  <a href="EDIT-REPO-LINK"><img src="box-fintech.svg" alt="FinTech Fraud Detection - Java, Spring Boot, MySQL" width="32%"></a>
+  <a href="EDIT-REPO-LINK"><img src="box-collab.svg" alt="Collaboration Analyzer - Python, Django, SQLite" width="32%"></a>
 </p>
-
-**Project links:** [AgriHire](https://github.com/Eswar21-K/Agrihire) · [FinTech Fraud Detection](EDIT-REPO-LINK) · [Collaboration Analyzer](EDIT-REPO-LINK) · [Air Pollution Monitor](EDIT-REPO-LINK) · [Fertilizer Shop System](EDIT-REPO-LINK) · [Book Shop Mobile App](EDIT-REPO-LINK)
-
+<p align="center">
+  <a href="EDIT-REPO-LINK"><img src="box-airpollution.svg" alt="Air Pollution Monitor - ESP8266, MQ135, Embedded C" width="32%"></a>
+  <a href="EDIT-REPO-LINK"><img src="box-fertilizer.svg" alt="Fertilizer Shop System - Java, MySQL" width="32%"></a>
+  <a href="EDIT-REPO-LINK"><img src="box-bookshop.svg" alt="Book Shop Mobile App - Java, XML" width="32%"></a>
+</p>
 ## Internships
 - **Python Intern**, Infosys Springboard 7.0 (Jun – Aug 2026)
 - **Java Development Intern**, Zaalima (Dec 2025 – Feb 2026)
