@@ -35,12 +35,28 @@ Completed **five internships** in Java, Python, full stack and web development.
   <a href="EDIT-REPO-LINK">Book Shop Mobile App</a>
 </p>
 
+## Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Eswar21-K?tab=repositories"><img src="projects-small.svg" alt="Featured projects: AgriHire (Python, Django, SQLite); FinTech Fraud Detection (Java, Spring Boot, MySQL); Collaboration Analyzer (Python, Django, SQLite); Air Pollution Monitor (ESP8266, MQ135, Embedded C); Fertilizer Shop System (Java, MySQL); Book Shop Mobile App (Java, XML)" width="750"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Eswar21-K/Agrihire">AgriHire</a> ·
+  <a href="EDIT-REPO-LINK">FinTech Fraud Detection</a> ·
+  <a href="EDIT-REPO-LINK">Collaboration Analyzer</a> ·
+  <a href="EDIT-REPO-LINK">Air Pollution Monitor</a> ·
+  <a href="EDIT-REPO-LINK">Fertilizer Shop System</a> ·
+  <a href="EDIT-REPO-LINK">Book Shop Mobile App</a>
+</p>
+
 ## Internships
-- **Python Intern**, Infosys Springboard 7.0 (Jun – Aug 2026)
-- **Java Development Intern**, Zaalima (Dec 2025 – Feb 2026)
-- **Java Development Intern**, Dovoo Technologies (Oct – Dec 2025)
-- **Web Development Intern**, Elevate Labs (May – Jun 2025)
-- **Full Stack Development Intern**, Systech Solutions (Apr – May 2025)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/eswar-k-5072b2301"><img src="internships.svg" alt="Internships: Python Intern at Infosys Springboard 7.0 (Jun 2026 – Aug 2026); Java Development Intern at Zaalima (Dec 2025 – Feb 2026); Java Development Intern at Dovoo Technologies (Oct 2025 – Dec 2025); Web Development Intern at Elevate Labs (May 2025 – Jun 2025); Full Stack Development Intern at Systech Solutions (Apr 2025 – May 2025)" width="750"></a>
+</p>
+
+
 
 ## Education
 - **M.Sc. Information Technology**, Bishop Heber College, Trichy (2026 – 2028)
