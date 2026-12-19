@@ -17,7 +17,7 @@ Completed **five internships** in Java, Python, full stack and web development.
 ## Technical Skills
 
 <p align="center">
-  <img src="skills-logos-2rows.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, MySQL, SQLite" width="800">
+  <a href="#technical-skills"><img src="skills-logos-2rows.svg" alt="Technical skills: Java, Python, PHP, C, C++, HTML5, CSS3, JavaScript, Spring Boot, Django, Flask, MySQL, SQLite" width="800"></a>
 </p>
 
 ## Featured Projects
@@ -36,7 +36,7 @@ Completed **five internships** in Java, Python, full stack and web development.
 ## Internships
 
 <p align="center">
-  <img src="internships.svg" alt="Internships: Python Intern at Infosys Springboard 7.0 (Jun 2026 – Aug 2026); Java Development Intern at Zaalima (Dec 2025 – Feb 2026); Java Development Intern at Dovoo Technologies (Oct 2025 – Dec 2025); Web Development Intern at Elevate Labs (May 2025 – Jun 2025); Full Stack Development Intern at Systech Solutions (Apr 2025 – May 2025)" width="750">
+  <a href="#internships"><img src="internships.svg" alt="Internships: Python Intern at Infosys Springboard 7.0 (Jun 2026 – Aug 2026); Java Development Intern at Zaalima (Dec 2025 – Feb 2026); Java Development Intern at Dovoo Technologies (Oct 2025 – Dec 2025); Web Development Intern at Elevate Labs (May 2025 – Jun 2025); Full Stack Development Intern at Systech Solutions (Apr 2025 – May 2025)" width="750"></a>
 </p>
 
 ## Education
